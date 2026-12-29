@@ -1,0 +1,6 @@
+.env
+__pycache__/
+*.pyc
+voice.wav
+sara_notes.txt
+.vscode/
